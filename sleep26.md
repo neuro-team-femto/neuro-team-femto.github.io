@@ -14,6 +14,8 @@ The ability of organisms to keep track of the time of day and maintain cycles of
 
 Both events are open to both experts and newcomers to the field. They will be held at the FEMTO-ST Institute in Besançon, in the *Jean-Jacques Gagnepain* amphithéatre, [FEMTO TEMIS Building, 15B avenue des Montboucons](https://maps.app.goo.gl/zt9eBHZ1CmZDoJnB6). Attendance is free, in the limit of available seats (no reservation taken). For non-FEMTO personnel, please be prepared to identify yourself with a mandatory ID document at the entrance counter. 
 
+Visio link for PhD defense (10am-12:30) : [http://visio.numerique.gouv.fr/sal-vhhe-lxl](http://visio.numerique.gouv.fr/sal-vhhe-lxl)
+
 **Information, contact:** [JJ Aucouturier](https://neuro-team-femto.github.io/people/jj_aucouturier/) (FEMTO-ST Institute, Besançon)
 
 
@@ -52,7 +54,11 @@ trajectory to an effectively one-dimensional manifold, while the twodimensional 
 - Prof. Laura Dugué, Université Paris Cité, Examiner
 - Dr. Richard Gao, Goethe University Frankfurt, Examiner
 
-<!-- **PhD manuscript**: Adl Zarrabi, A. (2025) Reverse-correlation modeling of deficits of prosody perception in right-hemisphere stroke. PhD manuscript, Université Marie et Louis Pasteur, Besançon, France. [pdf](/articles/2025/adl_zarrabi_phd_2025.pdf)--> 
+**PhD manuscript**: HU, Zhenxing (2026) Cracking the dynamical complexity of the sleep-onset period with interpretable data-driven modelling. PhD manuscript, Université Marie et Louis Pasteur, Besançon, France. [pdf](/articles/2026/hu_phd_2026.pdf) 
+
+**Visio link** for PhD defense (10am-12:30) : [http://visio.numerique.gouv.fr/sal-vhhe-lxl](http://visio.numerique.gouv.fr/sal-vhhe-lxl)
+
+
 
 ### 15th December afternoon - Invited lecture
 
