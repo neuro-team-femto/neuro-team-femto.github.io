@@ -1,5 +1,5 @@
 ---
-title: Mini-workshop on reverse correlation
+title: PhD defense & invited talk on the mathematics of sleep
 permalink: /sleep26/
 ---
 
